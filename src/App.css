@@ -774,3 +774,7 @@
     scroll-behavior: auto;
   }
 }
+
+[data-site-previous]:disabled {
+  visibility: hidden;
+}

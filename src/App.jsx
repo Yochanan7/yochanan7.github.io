@@ -370,7 +370,7 @@ function App() {
 
         <div className="bottom-controls">
           <div className="panel-step-controls">
-            <button
+            <button data-site-previous=""
               className="step-button"
               type="button"
               onClick={() => navigateToPanel(activePanel - 1)}
